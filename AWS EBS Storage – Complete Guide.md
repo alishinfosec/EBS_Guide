@@ -1,6 +1,6 @@
 # AWS EBS Storage – Complete Guide
 
-## 1. Introduction to AWS EBS (00:00 – 03:11)
+## 1. Introduction to AWS EBS 
 
 **Amazon Elastic Block Store (EBS):**  
 EBS provides block-level storage volumes for EC2 instances. Volumes are persistent and durable, surviving instance stops or terminations.
@@ -21,7 +21,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 2. Key Points About EBS (03:11 – 11:43)
+## 2. Key Points About EBS 
 
 **Volume Types:**
 
@@ -47,7 +47,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 3. Creating & Attaching New EBS (11:43 – 14:57)
+## 3. Creating & Attaching New EBS 
 
 ### Step-by-Step:
 1. Go to AWS Console → EC2 → Volumes → Create Volume
@@ -58,7 +58,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 4. Modify Size of EBS (14:57 – 16:08)
+## 4. Modify Size of EBS 
 
 ### Steps:
 1. Select volume → Actions → Modify Volume
@@ -72,7 +72,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 5. Detach and Delete EBS (16:08 – 17:05)
+## 5. Detach and Delete EBS 
 
 - **Detach Volume:** Ensure volume is not in use → Actions → Detach → Confirm  
 - **Delete Volume:** Only if backup exists → Actions → Delete → Confirm  
@@ -81,7 +81,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 6. Snapshot of EBS (Backup) (17:05 – 24:09)
+## 6. Snapshot of EBS (Backup) 
 
 - **Create Snapshot:** Select volume → Actions → Create Snapshot → Name & Tag  
 - **Restore Volume:** Snapshots → Create Volume → Attach to EC2  
@@ -91,7 +91,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 7. Mount New EBS into Linux (24:09 – 27:54)
+## 7. Mount New EBS into Linux 
 
 ### Steps:
 1. Identify volume: `lsblk`
@@ -102,7 +102,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 8. Unmount EBS (27:54 – 30:33)
+## 8. Unmount EBS 
 
 - Unmount: `sudo umount /mnt/myvolume`  
 - Detach in AWS Console if no longer needed  
@@ -111,7 +111,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 9. Copy Snapshot to Other Region and AZ (30:33 – 32:38)
+## 9. Copy Snapshot to Other Region and AZ 
 
 ### Steps:
 1. Snapshots → Actions → Copy → Select destination region  
@@ -126,7 +126,7 @@ EBS provides block-level storage volumes for EC2 instances. Volumes are persiste
 
 ---
 
-## 10. Encryption and Lifecycle Management (32:38 – End)
+## 10. Encryption and Lifecycle Management 
 
 - **Encryption:** Use AWS KMS keys; encrypt at creation or later  
 - **Lifecycle Management:** Automate snapshot creation/deletion using AWS Backup; set retention policies
